@@ -1,0 +1,23 @@
+[
+  {
+    "deviceId": "TRK001",
+    "latitude": -33.9249,
+    "longitude": 18.4241,
+    "timestamp": "2025-10-27T08:00:00Z",
+    "speed": 60
+  },
+  {
+    "deviceId": "TRK002",
+    "latitude": -33.9281,
+    "longitude": 18.4198,
+    "timestamp": "2025-10-27T08:05:00Z",
+    "speed": 45
+  },
+  {
+    "deviceId": "TRK003",
+    "latitude": -33.9312,
+    "longitude": 18.4315,
+    "timestamp": "2025-10-27T08:10:00Z",
+    "speed": 30
+  }
+]

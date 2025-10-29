@@ -1,0 +1,26 @@
+[
+  {
+    "deviceId": "TRK001",
+    "latitude": -33.9249,
+    "longitude": 18.4241,
+    "timestamp": "2025-10-27T08:00:00Z",
+    "speed": 60,
+    "location": "Cape Town, South Africa"
+  },
+  {
+    "deviceId": "TRK002",
+    "latitude": -4.4419,
+    "longitude": 15.2663,
+    "timestamp": "2025-10-27T08:05:00Z",
+    "speed": 45,
+    "location": "Kinshasa, Democratic Republic of Congo"
+  },
+  {
+    "deviceId": "TRK003",
+    "latitude": -20.1655,
+    "longitude": 57.5012,
+    "timestamp": "2025-10-27T08:10:00Z",
+    "speed": 30,
+    "location": "Port Louis, Mauritius"
+  }
+]

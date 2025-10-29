@@ -1,0 +1,285 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\147.4208f94decb5e173.js",
+      "PackagePath": "staticwebassets\\147.4208f94decb5e173.js"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\3rdpartylicenses.txt",
+      "PackagePath": "staticwebassets\\3rdpartylicenses.txt"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\973.6dfa336e2f4a1834.js",
+      "PackagePath": "staticwebassets\\973.6dfa336e2f4a1834.js"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\advice.jpg",
+      "PackagePath": "staticwebassets\\assets\\advice.jpg"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\agent.png",
+      "PackagePath": "staticwebassets\\assets\\agent.png"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\aircon.jpg",
+      "PackagePath": "staticwebassets\\assets\\aircon.jpg"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\background.jpg",
+      "PackagePath": "staticwebassets\\assets\\background.jpg"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\background1.jpg",
+      "PackagePath": "staticwebassets\\assets\\background1.jpg"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\background2.jpg",
+      "PackagePath": "staticwebassets\\assets\\background2.jpg"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\background3.jpg",
+      "PackagePath": "staticwebassets\\assets\\background3.jpg"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\contractors.jpg",
+      "PackagePath": "staticwebassets\\assets\\contractors.jpg"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\electric.jpg",
+      "PackagePath": "staticwebassets\\assets\\electric.jpg"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\flag.png",
+      "PackagePath": "staticwebassets\\assets\\flag.png"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\h1.png",
+      "PackagePath": "staticwebassets\\assets\\h1.png"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\h2.png",
+      "PackagePath": "staticwebassets\\assets\\h2.png"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\h3.png",
+      "PackagePath": "staticwebassets\\assets\\h3.png"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\h4.png",
+      "PackagePath": "staticwebassets\\assets\\h4.png"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\home\\car.jpg",
+      "PackagePath": "staticwebassets\\assets\\home\\car.jpg"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\home\\car2.jpg",
+      "PackagePath": "staticwebassets\\assets\\home\\car2.jpg"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\home\\dubai.jpg",
+      "PackagePath": "staticwebassets\\assets\\home\\dubai.jpg"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\home\\house.jpg",
+      "PackagePath": "staticwebassets\\assets\\home\\house.jpg"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\home\\house2.jpg",
+      "PackagePath": "staticwebassets\\assets\\home\\house2.jpg"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\home\\southafrica.jpg",
+      "PackagePath": "staticwebassets\\assets\\home\\southafrica.jpg"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\house.jpg",
+      "PackagePath": "staticwebassets\\assets\\house.jpg"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\house.png",
+      "PackagePath": "staticwebassets\\assets\\house.png"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\househome.jpg",
+      "PackagePath": "staticwebassets\\assets\\househome.jpg"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\icons\\icon-128x128.png",
+      "PackagePath": "staticwebassets\\assets\\icons\\icon-128x128.png"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\icons\\icon-144x144.png",
+      "PackagePath": "staticwebassets\\assets\\icons\\icon-144x144.png"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\icons\\icon-152x152.png",
+      "PackagePath": "staticwebassets\\assets\\icons\\icon-152x152.png"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\icons\\icon-192x192.png",
+      "PackagePath": "staticwebassets\\assets\\icons\\icon-192x192.png"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\icons\\icon-384x384.png",
+      "PackagePath": "staticwebassets\\assets\\icons\\icon-384x384.png"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\icons\\icon-512x512.png",
+      "PackagePath": "staticwebassets\\assets\\icons\\icon-512x512.png"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\icons\\icon-72x72.png",
+      "PackagePath": "staticwebassets\\assets\\icons\\icon-72x72.png"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\icons\\icon-96x96.png",
+      "PackagePath": "staticwebassets\\assets\\icons\\icon-96x96.png"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\img1.jpg",
+      "PackagePath": "staticwebassets\\assets\\img1.jpg"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\img2.jpg",
+      "PackagePath": "staticwebassets\\assets\\img2.jpg"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\img3.jpg",
+      "PackagePath": "staticwebassets\\assets\\img3.jpg"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\logo.png",
+      "PackagePath": "staticwebassets\\assets\\logo.png"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\logokiboko.png",
+      "PackagePath": "staticwebassets\\assets\\logokiboko.png"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\logoname.PNG",
+      "PackagePath": "staticwebassets\\assets\\logoname.PNG"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\logono.png",
+      "PackagePath": "staticwebassets\\assets\\logono.png"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\property.jpg",
+      "PackagePath": "staticwebassets\\assets\\property.jpg"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\sell.jpg",
+      "PackagePath": "staticwebassets\\assets\\sell.jpg"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\sellbuy.jpg",
+      "PackagePath": "staticwebassets\\assets\\sellbuy.jpg"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\spinner.gif",
+      "PackagePath": "staticwebassets\\assets\\spinner.gif"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\spinner2.gif",
+      "PackagePath": "staticwebassets\\assets\\spinner2.gif"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\spinner3.gif",
+      "PackagePath": "staticwebassets\\assets\\spinner3.gif"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\spinner4.gif",
+      "PackagePath": "staticwebassets\\assets\\spinner4.gif"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\vendu.png",
+      "PackagePath": "staticwebassets\\assets\\vendu.png"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\videos\\test.mp4",
+      "PackagePath": "staticwebassets\\assets\\videos\\test.mp4"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\assets\\videos\\test2.mp4",
+      "PackagePath": "staticwebassets\\assets\\videos\\test2.mp4"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\bootstrap-icons.70a9dee9e5ab72aa.woff",
+      "PackagePath": "staticwebassets\\bootstrap-icons.70a9dee9e5ab72aa.woff"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\bootstrap-icons.bfa90bda92a84a6a.woff2",
+      "PackagePath": "staticwebassets\\bootstrap-icons.bfa90bda92a84a6a.woff2"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\main.b95ed2177f1f8daf.js",
+      "PackagePath": "staticwebassets\\main.b95ed2177f1f8daf.js"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\manifest.webmanifest",
+      "PackagePath": "staticwebassets\\manifest.webmanifest"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\ngsw-worker.js",
+      "PackagePath": "staticwebassets\\ngsw-worker.js"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\ngsw.json",
+      "PackagePath": "staticwebassets\\ngsw.json"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\polyfills.bc7ca144978daf0c.js",
+      "PackagePath": "staticwebassets\\polyfills.bc7ca144978daf0c.js"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\runtime.b8320856ce265d50.js",
+      "PackagePath": "staticwebassets\\runtime.b8320856ce265d50.js"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\safety-worker.js",
+      "PackagePath": "staticwebassets\\safety-worker.js"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\scripts.6fe6725b87f2ceac.js",
+      "PackagePath": "staticwebassets\\scripts.6fe6725b87f2ceac.js"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\styles.bd4329415b8a6300.css",
+      "PackagePath": "staticwebassets\\styles.bd4329415b8a6300.css"
+    },
+    {
+      "Id": "D:\\kibokofixer\\API\\wwwroot\\worker-basic.min.js",
+      "PackagePath": "staticwebassets\\worker-basic.min.js"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.API.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.API.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.build.API.props",
+      "PackagePath": "build\\API.props"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.API.props",
+      "PackagePath": "buildMultiTargeting\\API.props"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.buildTransitive.API.props",
+      "PackagePath": "buildTransitive\\API.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
